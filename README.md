@@ -1,0 +1,1 @@
+# studiohat_os_ready
